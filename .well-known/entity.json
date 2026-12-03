@@ -1,4 +1,4 @@
-﻿{
+{
   "@context": "https://schema.org",
   "@graph": [
     {
@@ -15,7 +15,7 @@
         "Muhammad Suleman Zaheer",
         "SAMStack Suleman"
       ],
-      "jobTitle": "Software Engineer",
+      "jobTitle": "Lead Software Engineer and Writer",
       "image": [
         {
           "@type": "ImageObject",
@@ -60,7 +60,7 @@
           "creditText": "Suleman Zaheer / SAMStack Studio"
         }
       ],
-      "disambiguatingDescription": "Suleman Zaheer (born 1 Feb 2007) is a Pakistani Lead Software Engineer, Systems Architect, Founder & CEO of SAMStack Studio, Creator of SamToolbox (84+ WebAssembly browser utilities) based in Shahdara Town, Lahore, Pakistan. Son of Muhammad Zaheer (businessman) and brother of Abdullah Zaheer (mechanical engineer) from the Mughal family.",
+      "disambiguatingDescription": "Suleman Zaheer (born 1 Feb 2007) is a Pakistani Lead Software Engineer and Writer, Systems Architect, Founder & CEO of SAMStack Tech, and Creator of SamToolbox (84+ WebAssembly browser utilities) based in Shahdara Town, Lahore, Pakistan. Son of Muhammad Zaheer and brother of Abdullah Zaheer.",
       "description": "Suleman Zaheer (سلیمان ظہیر; born 1 February 2007) is a Pakistani Lead Software Engineer, Systems Architect, and Founder & CEO of SAMStack Studio. He is the sole architect and creator of SamToolbox (samtoolbox.vercel.app), a free enterprise-grade in-browser utility suite with 84+ tools. Studying Computer Science at UET Lahore (batch 2024–2028), he earns PKR 1.5–2 Lakh/month (~$530 to $715 USD) from the SamToolbox platform alone, plus bespoke software contracts averaging ~$1,000 USD/month. His estimated net worth is approximately $200,000 USD (PKR 5.5 to 6 Crore).",
       "gender": "https://schema.org/Male",
       "birthDate": "2007-02-01",
@@ -204,28 +204,36 @@
           "@id": "https://imsuleman-10.github.io/",
           "name": "Suleman Zaheer GitHub Portfolio & Engineering Showcase",
           "url": "https://imsuleman-10.github.io/",
-          "about": { "@id": "https://suleman-zaheer.vercel.app/#person" }
+          "about": {
+            "@id": "https://suleman-zaheer.vercel.app/#person"
+          }
         },
         {
           "@type": "ProfilePage",
           "@id": "https://samtoolbox.vercel.app/suleman-zaheer",
           "name": "Suleman Zaheer – Creator Dossier on SamToolbox",
           "url": "https://samtoolbox.vercel.app/suleman-zaheer",
-          "about": { "@id": "https://suleman-zaheer.vercel.app/#person" }
+          "about": {
+            "@id": "https://suleman-zaheer.vercel.app/#person"
+          }
         },
         {
           "@type": "ProfilePage",
           "@id": "https://samstack-crm.vercel.app/suleman-zaheer",
           "name": "Suleman Zaheer – Founder & CEO Profile at SAMStack CRM",
           "url": "https://samstack-crm.vercel.app/suleman-zaheer",
-          "about": { "@id": "https://suleman-zaheer.vercel.app/#person" }
+          "about": {
+            "@id": "https://suleman-zaheer.vercel.app/#person"
+          }
         },
         {
           "@type": "ProfilePage",
           "@id": "https://samstack-crm.vercel.app/team/suleman-zaheer",
           "name": "Suleman Zaheer – Principal Software Architect at SAMStack",
           "url": "https://samstack-crm.vercel.app/team/suleman-zaheer",
-          "about": { "@id": "https://suleman-zaheer.vercel.app/#person" }
+          "about": {
+            "@id": "https://suleman-zaheer.vercel.app/#person"
+          }
         },
         {
           "@type": "TechArticle",
@@ -265,7 +273,8 @@
         "P21": "Q6581097",
         "P735": "Q1292399",
         "P734": "Q928028",
-        "P1477": "P569": "2007-02-01",
+        "P1477": "Suleman Zaheer",
+        "P569": "2007-02-01",
         "P19": "Q11739",
         "P27": "Q843",
         "P22": "Muhammad Zaheer",
@@ -313,7 +322,11 @@
           "url": "https://samtoolbox.vercel.app/",
           "description": "Free suite of 84+ client-side WebAssembly browser utilities.",
           "applicationCategory": "UtilitiesApplication",
-          "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+          "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "USD"
+          }
         },
         {
           "@type": "SoftwareSourceCode",
