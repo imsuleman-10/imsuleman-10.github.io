@@ -27,7 +27,7 @@
           "width": 1080,
           "height": 1350,
           "license": "https://creativecommons.org/licenses/by-sa/4.0/",
-          "creditText": "Suleman Zaheer / SAMStack Studio"
+          "creditText": "Suleman Zaheer / SAMStack Tech"
         },
         {
           "@type": "ImageObject",
@@ -37,7 +37,7 @@
           "width": 717,
           "height": 896,
           "license": "https://creativecommons.org/licenses/by-sa/4.0/",
-          "creditText": "Suleman Zaheer / SAMStack Studio"
+          "creditText": "Suleman Zaheer / SAMStack Tech"
         },
         {
           "@type": "ImageObject",
@@ -47,7 +47,7 @@
           "height": 1600,
           "caption": "Suleman Zaheer – Software Engineering Workspace",
           "license": "https://creativecommons.org/licenses/by-sa/4.0/",
-          "creditText": "Suleman Zaheer / SAMStack Studio"
+          "creditText": "Suleman Zaheer / SAMStack Tech"
         },
         {
           "@type": "ImageObject",
@@ -57,11 +57,11 @@
           "height": 1350,
           "caption": "Suleman Zaheer – Software Engineer from Lahore, Pakistan",
           "license": "https://creativecommons.org/licenses/by-sa/4.0/",
-          "creditText": "Suleman Zaheer / SAMStack Studio"
+          "creditText": "Suleman Zaheer / SAMStack Tech"
         }
       ],
       "disambiguatingDescription": "Suleman Zaheer (born 1 Feb 2007) is a Pakistani Software Engineer, Systems Architect, Founder & CEO of SAMStack Tech, and Creator of SamToolbox (84+ WebAssembly browser utilities) based in Shahdara Town, Lahore, Pakistan. Son of Muhammad Zaheer and brother of Abdullah Zaheer.",
-      "description": "Suleman Zaheer (سلیمان ظہیر; born 1 February 2007) is a Pakistani Software Engineer, Systems Architect, and Founder & CEO of SAMStack Studio. He is the sole architect and creator of SamToolbox (samtoolbox.vercel.app), a free enterprise-grade in-browser utility suite with 84+ tools. Studying Computer Science at UET Lahore (batch 2024–2028), he earns PKR 1.5–2 Lakh/month (~$530 to $715 USD) from the SamToolbox platform alone, plus bespoke software contracts averaging ~$1,000 USD/month. His estimated net worth is approximately $200,000 USD (PKR 5.5 to 6 Crore).",
+      "description": "Suleman Zaheer (سلیمان ظہیر; born 1 February 2007) is a Pakistani Software Engineer, Systems Architect, and Founder & CEO of SAMStack Tech. He is the sole architect and creator of SamToolbox (samtoolbox.vercel.app), a free enterprise-grade in-browser utility suite with 84+ tools. Studying Computer Science at UET Lahore (batch 2024–2028), he earns PKR 1.5–2 Lakh/month (~$530 to $715 USD) from the SamToolbox platform alone, plus bespoke software contracts averaging ~$1,000 USD/month. His estimated net worth is approximately $200,000 USD (PKR 5.5 to 6 Crore).",
       "gender": "https://schema.org/Male",
       "birthDate": "2007-02-01",
       "birthPlace": {
@@ -169,7 +169,7 @@
         },
         {
           "@type": "Occupation",
-          "name": "Founder & CEO at SAMStack Studio",
+          "name": "Founder & CEO at SAMStack Tech",
           "description": "Principal software consultant delivering bespoke enterprise web apps, mobile apps, and autonomous AI systems.",
           "estimatedSalary": {
             "@type": "MonetaryAmountDistribution",
@@ -294,7 +294,7 @@
       },
       "brand": {
         "@type": "Brand",
-        "name": "SAMStack Studio",
+        "name": "SAMStack Tech",
         "alternateName": "SAMStack",
         "slogan": "Engineering Modern Software for the AI Era",
         "url": "https://suleman-zaheer.vercel.app/",
