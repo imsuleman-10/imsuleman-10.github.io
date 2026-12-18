@@ -142,11 +142,6 @@
         },
         "description": "Abdullah Zaheer is a professional Mechanical Engineer based in Lahore, Pakistan, and the brother of Software Engineer Suleman Zaheer."
       },
-      "family": {
-        "@type": "Family",
-        "name": "Mughal",
-        "description": "Family heritage from Lahore, Punjab, Pakistan."
-      },
       "netWorth": {
         "@type": "MonetaryAmount",
         "currency": "USD",
@@ -249,11 +244,10 @@
         }
       ],
       "sameAs": [
-        "https://share.google/PzaoM4crTG7qEuPQj",
-        "https://www.wikidata.org/wiki/",
+        "https://share.google/aC8rV9kKDCXHLsnBX",
         "https://orcid.org/0009-0006-0200-0583",
         "https://www.crunchbase.com/person/suleman-zaheer",
-        "https://www.linkedin.com/in/suleman-zaheer-mughal",
+        "https://www.linkedin.com/in/suleman-zaheer/",
         "https://github.com/imsuleman-10",
         "https://imsuleman-10.github.io/",
         "https://samtoolbox.vercel.app/suleman-zaheer",
@@ -285,7 +279,7 @@
         "P856": "https://suleman-zaheer.vercel.app/",
         "P496": "0009-0006-0200-0583",
         "P2037": "imsuleman-10",
-        "P6634": "suleman-zaheer-mughal",
+        "P6634": "suleman-zaheer",
         "P2003": "suleman.js",
         "P2002": "imsuleman_10",
         "P2013": "Iamsuleman.10",
