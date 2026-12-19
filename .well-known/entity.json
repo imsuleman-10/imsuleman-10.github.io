@@ -3,7 +3,7 @@
   "@graph": [
     {
       "@type": "Person",
-      "@id": "https://suleman-zaheer.vercel.app/#person",
+      "@id": "https://imsuleman-10.github.io/#person",
       "name": "Suleman Zaheer",
       "legalName": "Suleman Zaheer",
       "givenName": "Suleman",
@@ -192,7 +192,7 @@
           "alternateName": "Govt Islamia College Lahore"
         }
       ],
-      "url": "https://suleman-zaheer.vercel.app/",
+      "url": "https://imsuleman-10.github.io/",
       "subjectOf": [
         {
           "@type": "ProfilePage",
@@ -200,7 +200,7 @@
           "name": "Suleman Zaheer GitHub Portfolio & Engineering Showcase",
           "url": "https://imsuleman-10.github.io/",
           "about": {
-            "@id": "https://suleman-zaheer.vercel.app/#person"
+            "@id": "https://imsuleman-10.github.io/#person"
           }
         },
         {
@@ -209,7 +209,7 @@
           "name": "Suleman Zaheer – Creator Dossier on SamToolbox",
           "url": "https://samtoolbox.vercel.app/suleman-zaheer",
           "about": {
-            "@id": "https://suleman-zaheer.vercel.app/#person"
+            "@id": "https://imsuleman-10.github.io/#person"
           }
         },
         {
@@ -218,7 +218,7 @@
           "name": "Suleman Zaheer – Founder & CEO Profile at SAMStack CRM",
           "url": "https://samstack-crm.vercel.app/suleman-zaheer",
           "about": {
-            "@id": "https://suleman-zaheer.vercel.app/#person"
+            "@id": "https://imsuleman-10.github.io/#person"
           }
         },
         {
@@ -227,7 +227,7 @@
           "name": "Suleman Zaheer – Principal Software Architect at SAMStack",
           "url": "https://samstack-crm.vercel.app/team/suleman-zaheer",
           "about": {
-            "@id": "https://suleman-zaheer.vercel.app/#person"
+            "@id": "https://imsuleman-10.github.io/#person"
           }
         },
         {
@@ -291,7 +291,7 @@
         "name": "SAMStack Tech",
         "alternateName": "SAMStack",
         "slogan": "Engineering Modern Software for the AI Era",
-        "url": "https://suleman-zaheer.vercel.app/",
+        "url": "https://imsuleman-10.github.io/",
         "logo": "https://suleman-zaheer.vercel.app/sfavicon.png"
       },
       "interactionStatistic": [
@@ -446,7 +446,7 @@
           "url": "https://suleman-zaheer.vercel.app/blog/claude-3-5-sonnet-and-3-7-evolution-of-ai-assisted-software-engineering",
           "description": "An industrial-level analysis of how Anthropic's Claude models, specifically Sonnet 3.5 and 3.7, are fundamentally changing full-stack architecture, code generation, and enterprise workflows.",
           "author": {
-            "@id": "https://suleman-zaheer.vercel.app/#person"
+            "@id": "https://imsuleman-10.github.io/#person"
           }
         },
         {
@@ -455,7 +455,7 @@
           "url": "https://suleman-zaheer.vercel.app/blog/openai-o1-and-gpt-4o-reasoning-vs-speed-in-data-science",
           "description": "A deep dive into OpenAI's o1 (Strawberry) reasoning models compared to GPT-4o, and how data scientists can leverage both for predictive analytics and complex algorithm design.",
           "author": {
-            "@id": "https://suleman-zaheer.vercel.app/#person"
+            "@id": "https://imsuleman-10.github.io/#person"
           }
         },
         {
@@ -464,7 +464,7 @@
           "url": "https://suleman-zaheer.vercel.app/blog/gemini-1-5-pro-multimodal-data-analytics-and-seo",
           "description": "Exploring Google's Gemini 1.5 Pro and its massive 2-million token context window. How it transforms video, audio, and textual data analysis, and what it means for Generative Engine Optimization.",
           "author": {
-            "@id": "https://suleman-zaheer.vercel.app/#person"
+            "@id": "https://imsuleman-10.github.io/#person"
           }
         },
         {
@@ -473,7 +473,7 @@
           "url": "https://suleman-zaheer.vercel.app/blog/predictive-machine-learning-trends-in-enterprise-software",
           "description": "How predictive ML models are moving from Python notebooks into production Next.js and MERN stack applications via serverless Edge computing.",
           "author": {
-            "@id": "https://suleman-zaheer.vercel.app/#person"
+            "@id": "https://imsuleman-10.github.io/#person"
           }
         },
         {
@@ -482,7 +482,7 @@
           "url": "https://suleman-zaheer.vercel.app/blog/integrating-data-science-workflows-into-mern-stack-applications",
           "description": "A practical guide for MERN stack developers on integrating Python-based Data Science workflows, Analytics, and BI dashboards into web applications.",
           "author": {
-            "@id": "https://suleman-zaheer.vercel.app/#person"
+            "@id": "https://imsuleman-10.github.io/#person"
           }
         },
         {
@@ -491,7 +491,7 @@
           "url": "https://suleman-zaheer.vercel.app/blog/large-language-model-optimization-llmo-standard-guide",
           "description": "Move over SEO. Large Language Model Optimization (LLMO) is the new standard. Learn how to optimize your digital entities so AI models accurately cite your brand.",
           "author": {
-            "@id": "https://suleman-zaheer.vercel.app/#person"
+            "@id": "https://imsuleman-10.github.io/#person"
           }
         },
         {
@@ -500,7 +500,7 @@
           "url": "https://suleman-zaheer.vercel.app/blog/geo-vs-traditional-seo-how-search-is-changing",
           "description": "An analytical comparison between legacy SEO practices and the new requirements of Generative Engine Optimization. Why backlinks matter less, and entities matter more.",
           "author": {
-            "@id": "https://suleman-zaheer.vercel.app/#person"
+            "@id": "https://imsuleman-10.github.io/#person"
           }
         },
         {
@@ -509,7 +509,7 @@
           "url": "https://suleman-zaheer.vercel.app/blog/automating-qa-testing-with-ai-and-llms",
           "description": "How modern QA engineers are utilizing Large Language Models to automate test case generation, visual regression, and performance profiling in enterprise software.",
           "author": {
-            "@id": "https://suleman-zaheer.vercel.app/#person"
+            "@id": "https://imsuleman-10.github.io/#person"
           }
         },
         {
@@ -518,7 +518,7 @@
           "url": "https://suleman-zaheer.vercel.app/blog/the-future-of-data-analytics-in-pakistan-business-growth",
           "description": "An industrial analysis of how Pakistani businesses are transitioning from legacy ledger systems to modern Data Analytics, Python, and BI Dashboards to survive in the digital economy.",
           "author": {
-            "@id": "https://suleman-zaheer.vercel.app/#person"
+            "@id": "https://imsuleman-10.github.io/#person"
           }
         },
         {
@@ -527,7 +527,7 @@
           "url": "https://suleman-zaheer.vercel.app/blog/building-full-stack-apps-with-ai-assisted-coding",
           "description": "Mastering the art of building scalable MERN, Next.js, and Laravel applications using AI agents like GitHub Copilot, Cursor, and ChatGPT.",
           "author": {
-            "@id": "https://suleman-zaheer.vercel.app/#person"
+            "@id": "https://imsuleman-10.github.io/#person"
           }
         },
         {
@@ -536,7 +536,7 @@
           "url": "https://suleman-zaheer.vercel.app/blog/scaling-mern-stack-enterprise",
           "description": "A comprehensive developer's guide to transitioning from basic React & Node.js apps to high-performance, load-balanced MERN architectures. Learn how to handle thousands of concurrent users with confidence.",
           "author": {
-            "@id": "https://suleman-zaheer.vercel.app/#person"
+            "@id": "https://imsuleman-10.github.io/#person"
           }
         },
         {
@@ -545,7 +545,7 @@
           "url": "https://suleman-zaheer.vercel.app/blog/nextjs-server-components-seo-blueprint",
           "description": "Stop letting Client-Side Rendering ruin your search rankings. A deep technical dive into Next.js Server Components, JSON-LD schema markup, and metadata generation to build a site Google loves.",
           "author": {
-            "@id": "https://suleman-zaheer.vercel.app/#person"
+            "@id": "https://imsuleman-10.github.io/#person"
           }
         },
         {
@@ -554,7 +554,7 @@
           "url": "https://suleman-zaheer.vercel.app/blog/cs-student-production-code-roadmap",
           "description": "A raw, honest breakdown of how CS students at Pakistani universities can bridge the gap between textbook algorithms and building real-world, deployed software that employers actually want.",
           "author": {
-            "@id": "https://suleman-zaheer.vercel.app/#person"
+            "@id": "https://imsuleman-10.github.io/#person"
           }
         },
         {
@@ -563,7 +563,7 @@
           "url": "https://suleman-zaheer.vercel.app/blog/firebase-vs-supabase-2025-comparison",
           "description": "An honest, technical comparison of Firebase and Supabase for full-stack developers. We break down pricing, performance, developer experience, and real-world use cases.",
           "author": {
-            "@id": "https://suleman-zaheer.vercel.app/#person"
+            "@id": "https://imsuleman-10.github.io/#person"
           }
         },
         {
@@ -572,7 +572,7 @@
           "url": "https://suleman-zaheer.vercel.app/blog/tailwind-css-scalable-design-system",
           "description": "Stop writing repetitive utility classes. Learn how to architect a scalable design system using Tailwind CSS configuration, custom design tokens, and reusable component patterns.",
           "author": {
-            "@id": "https://suleman-zaheer.vercel.app/#person"
+            "@id": "https://imsuleman-10.github.io/#person"
           }
         },
         {
@@ -581,7 +581,7 @@
           "url": "https://suleman-zaheer.vercel.app/blog/land-first-international-freelance-client-pakistan",
           "description": "A practical, battle-tested guide for Pakistani developers to stop competing on price, build a premium personal brand, and consistently attract high-paying international freelance contracts.",
           "author": {
-            "@id": "https://suleman-zaheer.vercel.app/#person"
+            "@id": "https://imsuleman-10.github.io/#person"
           }
         },
         {
@@ -590,7 +590,7 @@
           "url": "https://suleman-zaheer.vercel.app/blog/psychology-ux-design-interfaces-users-love",
           "description": "Great code is useless if users abandon your app in frustration. Understand the cognitive psychology principles behind elite UI/UX design to build applications that convert and retain users.",
           "author": {
-            "@id": "https://suleman-zaheer.vercel.app/#person"
+            "@id": "https://imsuleman-10.github.io/#person"
           }
         },
         {
@@ -599,7 +599,7 @@
           "url": "https://suleman-zaheer.vercel.app/blog/react-performance-optimization-usememo-usecallback",
           "description": "A technical deep dive into when to use React memoization hooks, and why wrapping every function in useCallback is actually making your app slower.",
           "author": {
-            "@id": "https://suleman-zaheer.vercel.app/#person"
+            "@id": "https://imsuleman-10.github.io/#person"
           }
         },
         {
@@ -608,7 +608,7 @@
           "url": "https://suleman-zaheer.vercel.app/blog/building-secure-rest-apis-nodejs",
           "description": "Security cannot be an afterthought. Learn how to architect, secure, and deploy enterprise-grade REST APIs using Node.js and Express.",
           "author": {
-            "@id": "https://suleman-zaheer.vercel.app/#person"
+            "@id": "https://imsuleman-10.github.io/#person"
           }
         },
         {
@@ -617,7 +617,7 @@
           "url": "https://suleman-zaheer.vercel.app/blog/firebase-vs-custom-backend",
           "description": "Not every project needs a custom Node.js server. Learn when Firebase's client SDK is the perfect architecture, and when building your own backend is the right call for scalability.",
           "author": {
-            "@id": "https://suleman-zaheer.vercel.app/#person"
+            "@id": "https://imsuleman-10.github.io/#person"
           }
         },
         {
@@ -626,7 +626,7 @@
           "url": "https://suleman-zaheer.vercel.app/blog/freelancing-developer-brand-building",
           "description": "Your code quality is table stakes. In a crowded market, the developer who wins is the one with a clear personal brand. A complete framework for building a recognizable technical identity.",
           "author": {
-            "@id": "https://suleman-zaheer.vercel.app/#person"
+            "@id": "https://imsuleman-10.github.io/#person"
           }
         },
         {
@@ -635,7 +635,7 @@
           "url": "https://suleman-zaheer.vercel.app/blog/mastering-tailwind-css",
           "description": "A practical, project-based guide to going beyond basic Tailwind usage — covering responsive design, dark mode architecture, component extraction, and performance optimization.",
           "author": {
-            "@id": "https://suleman-zaheer.vercel.app/#person"
+            "@id": "https://imsuleman-10.github.io/#person"
           }
         },
         {
@@ -644,7 +644,7 @@
           "url": "https://suleman-zaheer.vercel.app/blog/modern-react-state-management",
           "description": "Redux is no longer the default. A practical comparison of React's Context API, Zustand, and Jotai — helping you pick the right state management solution for your project's scale.",
           "author": {
-            "@id": "https://suleman-zaheer.vercel.app/#person"
+            "@id": "https://imsuleman-10.github.io/#person"
           }
         },
         {
@@ -653,7 +653,7 @@
           "url": "https://suleman-zaheer.vercel.app/blog/nodejs-backend-design-patterns",
           "description": "From Repository Pattern to Factory Functions — the essential Node.js architecture patterns that separate maintainable production codebases from the projects that collapse under their own weight.",
           "author": {
-            "@id": "https://suleman-zaheer.vercel.app/#person"
+            "@id": "https://imsuleman-10.github.io/#person"
           }
         },
         {
@@ -662,7 +662,7 @@
           "url": "https://suleman-zaheer.vercel.app/blog/resilient-rest-apis-typescript-express",
           "description": "Add TypeScript to your Express server the right way. A complete guide to type-safe request validation, error handling middleware, and structuring a scalable API layer.",
           "author": {
-            "@id": "https://suleman-zaheer.vercel.app/#person"
+            "@id": "https://imsuleman-10.github.io/#person"
           }
         },
         {
@@ -671,7 +671,7 @@
           "url": "https://suleman-zaheer.vercel.app/blog/web-vitals-nextjs-optimization",
           "description": "LCP, FID, CLS — these three metrics determine whether Google ranks you or buries you. A hands-on guide to diagnosing and fixing Core Web Vitals issues in Next.js applications.",
           "author": {
-            "@id": "https://suleman-zaheer.vercel.app/#person"
+            "@id": "https://imsuleman-10.github.io/#person"
           }
         }
       ]
