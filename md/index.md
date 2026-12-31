@@ -14,3 +14,4 @@
 | `/about/` | [about.md](https://imsuleman-10.github.io/md/about.md) | `AboutPage` |
 | `/wiki/` | [wiki.md](https://imsuleman-10.github.io/md/wiki.md) | `Article` |
 | `/photos/` | [photos.md](https://imsuleman-10.github.io/md/photos.md) | `ImageGallery` |
+| `/cv/` | [cv.md](https://imsuleman-10.github.io/md/cv.md) | `ProfilePage` |

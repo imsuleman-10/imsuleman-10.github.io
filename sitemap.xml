@@ -51,4 +51,12 @@
     <xhtml:link rel="alternate" hreflang="en-PK" href="https://imsuleman-10.github.io/photos/"/>
     <xhtml:link rel="alternate" hreflang="ur" href="https://imsuleman-10.github.io/photos/"/>
   </url>
+  <!-- Curriculum Vitae (CV) -->
+  <url>
+    <loc>https://imsuleman-10.github.io/cv/</loc>
+    <lastmod>2026-12-31T00:00:00+00:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
 </urlset>
