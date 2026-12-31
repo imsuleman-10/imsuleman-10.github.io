@@ -11,6 +11,8 @@ Allow: /wiki/
 Allow: /photos/
 Allow: /llms.txt
 Allow: /llms-full.txt
+Allow: /agents.md
+Allow: /md/
 Allow: /assets/
 Allow: /sitemap.xml
 Allow: /sitemap-images.xml

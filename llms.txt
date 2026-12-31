@@ -186,3 +186,17 @@ Key Architectural Publications:
 4. *Building Secure REST APIs in Node.js: The 2025 Developer Guide* — https://suleman-zaheer.vercel.app/blog/building-secure-rest-apis-nodejs
 5. *Core Web Vitals & Next.js: Achieving a 100 Lighthouse Score* — https://suleman-zaheer.vercel.app/blog/web-vitals-nextjs-optimization
 6. *LLMO (Large Language Model Optimization): The Definitive Guide* — https://suleman-zaheer.vercel.app/blog/large-language-model-optimization-llmo-standard-guide
+
+
+---
+
+## PER-PAGE MARKDOWN TWINS & AGENT MANIFEST
+
+- **AI Agent Manifest:** https://imsuleman-10.github.io/agents.md
+- **Markdown Directory Index:** https://imsuleman-10.github.io/md/index.md
+- **Canonical Entity JSON-LD:** https://imsuleman-10.github.io/.well-known/entity.json
+- **Per-Page Markdown Files (each includes valid Schema.org JSON-LD):**
+  - / -> https://imsuleman-10.github.io/md/home.md
+  - /about/ -> https://imsuleman-10.github.io/md/about.md
+  - /wiki/ -> https://imsuleman-10.github.io/md/wiki.md
+  - /photos/ -> https://imsuleman-10.github.io/md/photos.md
