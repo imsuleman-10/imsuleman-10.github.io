@@ -275,20 +275,20 @@ html[data-theme="dark"] .pj-icon-moon { display: block; }
    FIX HOME HERO & PAGE TOP SPACING (No longer touches fixed navbar!)
    ========================================================================== */
 body {
-  padding-top: 84px !important;
+  padding-top: 74px !important;
 }
 .hero {
   background: var(--pj-bg) !important;
-  padding-top: clamp(3rem, 6vw, 5.5rem) !important;
-  padding-bottom: clamp(3rem, 6vw, 5rem) !important;
-  min-height: calc(100vh - 84px);
+  padding-top: clamp(1.25rem, 2.5vw, 2.25rem) !important;
+  padding-bottom: clamp(2rem, 4vw, 3.5rem) !important;
+  min-height: calc(100vh - 74px);
   display: flex;
   align-items: center;
 }
 .hero-greeting {
   color: var(--pj-ink-soft) !important;
-  margin-top: 0.5rem !important;
-  margin-bottom: 0.75rem !important;
+  margin-top: 0 !important;
+  margin-bottom: 0.65rem !important;
 }
 .hero-greeting::before {
   background: var(--pj-ink) !important;
