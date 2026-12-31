@@ -417,35 +417,38 @@
       .cards-grid { grid-template-columns: 1fr; }
     }
   </style>
-  <link rel="stylesheet" href="/assets/editorial-theme.css?v=1">
+  <link rel="stylesheet" href="/assets/editorial-theme.css?v=2">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.15.1/devicon.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&display=swap" rel="stylesheet">
 </head>
 <body>
 
   <!-- HEADER -->
-  <header class="navbar" role="banner">
-    <div class="container nav-inner">
-      <a href="/" class="nav-logo" aria-label="Suleman Zaheer Home">
-        <span class="nav-logo-badge">SZ</span>
-        <span>Suleman Zaheer</span>
-      </a>
+  <header class="pj-header" role="banner">
+    <div class="pj-nav-inner">
+      <a href="/" class="pj-brand" aria-label="Suleman Zaheer — Home">Suleman.</a>
 
-      <button class="hamburger" id="hamburger" aria-label="Toggle navigation">
-        <span class="bar"></span>
-        <span class="bar"></span>
-        <span class="bar"></span>
-      </button>
+      <nav class="pj-pill-nav" role="navigation" aria-label="Main navigation">
+        <a href="/" class="pj-pill-link">Home</a>
+        <a href="/about/" class="pj-pill-link active"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 10a2 2 0 0 0-2 2c0 1.02-.1 2.51-.26 4"/><path d="M14 13.12c0 2.38 0 6.38-1 8.88"/><path d="M17.29 21.02c.12-.6.43-2.3.5-3.02"/><path d="M2 12a10 10 0 0 1 18-6"/><path d="M2 16h.01"/><path d="M21.8 16c.2-2 .131-5.354 0-6"/><path d="M5 19.5C5.5 18 6 15 6 12a6 6 0 0 1 .34-2"/><path d="M8.65 22c.21-.66.45-1.32.57-2"/><path d="M9 6.8a6 6 0 0 1 9 5.2v2"/></svg>About</a>
+        <a href="/#contact" class="pj-pill-link">Contact</a>
+        <a href="https://suleman-zaheer.vercel.app/suleman-zaheer-cv.pdf" target="_blank" rel="noopener noreferrer" class="pj-pill-cta">Resume</a>
+      </nav>
 
-      <ul class="nav-menu" id="navMenu">
-        <li><a href="/" class="nav-link">Overview</a></li>
-        <li><a href="/about/" class="nav-link active">About Dossier</a></li>
-        <li><a href="/wiki/" class="nav-link">Wikipedia Article</a></li>
-        <li><a href="/photos/" class="nav-link">Photos</a></li>
-        <li><a href="https://samtoolbox.vercel.app/" target="_blank" rel="noopener noreferrer" class="nav-link">SamToolbox ↗</a></li>
-        <li><a href="https://suleman-zaheer.vercel.app/" target="_blank" rel="noopener noreferrer" class="nav-cta">Apex Portfolio 👑</a></li>
-      </ul>
+      <div class="pj-nav-actions">
+        <button type="button" class="pj-icon-btn" id="pjThemeToggle" aria-label="Toggle theme"><svg class="pj-icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg><svg class="pj-icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg></button>
+        <button type="button" class="pj-icon-btn pj-hamburger" id="pjHamburger" aria-label="Toggle menu" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+      </div>
     </div>
   </header>
+  <nav class="pj-mobile-drawer" id="pjMobileDrawer" aria-label="Mobile navigation">
+    <a href="/" class="">Home</a>
+    <a href="/about/" class="active">About</a>
+    <a href="/wiki/" class="">Wiki</a>
+    <a href="/photos/" class="">Photos</a>
+    <a href="/#contact">Contact</a>
+    <a href="https://suleman-zaheer.vercel.app/suleman-zaheer-cv.pdf" target="_blank" rel="noopener noreferrer" class="pj-mobile-cta">Resume ↗</a>
+  </nav>
 
   <!-- MAIN -->
   <main class="container" role="main">
@@ -560,126 +563,93 @@
 
     </div>
 
-    <!-- ══════════════════════════════════════════════════════════
-         MY STACK — Categorized Editorial Technology Grid
-    ══════════════════════════════════════════════════════════ -->
-    <section class="ed-section" id="my-stack" aria-labelledby="stack-heading">
-      <div class="ed-section-header">
-        <div>
-          <p class="ed-eyebrow">Tools &amp; Craft</p>
-          <h2 class="ed-title" id="stack-heading">My Stack</h2>
-          <p class="ed-subtitle">Core languages, frameworks, infrastructure, and AI workflows I use daily to architect fast, zero-upload web apps and enterprise systems.</p>
-        </div>
-        <a href="https://samtoolbox.vercel.app/" target="_blank" rel="noopener noreferrer" class="ed-link-pill">
-          Explore SamToolbox <span aria-hidden="true">↗</span>
-        </a>
+    <!-- MY STACK — Exact Overlapping Circular Badges -->
+    <section class="pj-stack-section" id="my-stack" aria-labelledby="stack-heading">
+      <h2 class="pj-hand-heading" id="stack-heading">My stack</h2>
+      <div class="pj-stack-row" role="list" aria-label="Technology stack">
+        <div class="pj-stack-circle" role="listitem" data-name="Figma" tabindex="0"><i class="devicon-figma-plain colored"></i></div>
+        <div class="pj-stack-circle" role="listitem" data-name="VS Code" tabindex="0"><i class="devicon-vscode-plain colored"></i></div>
+        <div class="pj-stack-circle" role="listitem" data-name="TypeScript" tabindex="0"><i class="devicon-typescript-plain colored"></i></div>
+        <div class="pj-stack-circle" role="listitem" data-name="JavaScript" tabindex="0"><i class="devicon-javascript-plain colored"></i></div>
+        <div class="pj-stack-circle" role="listitem" data-name="Tailwind CSS" tabindex="0"><i class="devicon-tailwindcss-plain colored"></i></div>
+        <div class="pj-stack-circle" role="listitem" data-name="React" tabindex="0"><i class="devicon-react-original colored"></i></div>
+        <div class="pj-stack-circle" role="listitem" data-name="Next.js" tabindex="0"><i class="devicon-nextjs-plain"></i></div>
+        <div class="pj-stack-circle" role="listitem" data-name="Node.js" tabindex="0"><i class="devicon-nodejs-plain colored"></i></div>
+        <div class="pj-stack-circle" role="listitem" data-name="Python" tabindex="0"><i class="devicon-python-plain colored"></i></div>
+        <div class="pj-stack-circle" role="listitem" data-name="Flutter" tabindex="0"><i class="devicon-flutter-plain colored"></i></div>
+        <div class="pj-stack-circle" role="listitem" data-name="HTML5" tabindex="0"><i class="devicon-html5-plain colored"></i></div>
+        <div class="pj-stack-circle" role="listitem" data-name="CSS3" tabindex="0"><i class="devicon-css3-plain colored"></i></div>
+        <div class="pj-stack-circle" role="listitem" data-name="Git" tabindex="0"><i class="devicon-git-plain colored"></i></div>
+        <div class="pj-stack-circle" role="listitem" data-name="GitHub" tabindex="0"><i class="devicon-github-original"></i></div>
+        <div class="pj-stack-circle" role="listitem" data-name="Docker" tabindex="0"><i class="devicon-docker-plain colored"></i></div>
       </div>
+    </section>
 
-      <div class="stack-categories">
-        <div class="stack-group">
-          <div class="stack-group-label">Frontend &amp; Interface</div>
-          <div class="stack-grid">
-            <div class="stack-item"><i class="devicon-nextjs-plain"></i><span>Next.js</span></div>
-            <div class="stack-item"><i class="devicon-react-original colored"></i><span>React</span></div>
-            <div class="stack-item"><i class="devicon-typescript-plain colored"></i><span>TypeScript</span></div>
-            <div class="stack-item"><i class="devicon-javascript-plain colored"></i><span>JavaScript</span></div>
-            <div class="stack-item"><i class="devicon-tailwindcss-plain colored"></i><span>Tailwind</span></div>
-            <div class="stack-item"><i class="devicon-html5-plain colored"></i><span>HTML5</span></div>
+    <!-- PHOTOS — Exact 4-Image Shuffleable Polaroid Stack + Lightbox -->
+    <section class="pj-photos-section" id="photos" aria-label="Photos">
+      <div class="pj-photos-layout">
+        <div class="pj-polaroid-deck-wrap">
+          <div class="pj-polaroid-deck" id="pjPolaroidDeck" aria-label="Shuffleable photo stack (click to cycle through 4 photos)">
+            <div class="pj-polaroid" data-pos="0">
+              <div class="pj-polaroid-img-wrap">
+                <img src="/gallery/suleman-zaheer-software-engineer-writer-lahore.jpeg" alt="Suleman Zaheer — Executive Portrait, Lahore">
+                <button type="button" class="pj-open-btn" aria-label="Open photo">Open</button>
+              </div>
+              <div class="pj-polaroid-caption">Lahore, 2026</div>
+            </div>
+
+            <div class="pj-polaroid" data-pos="1">
+              <div class="pj-polaroid-img-wrap">
+                <img src="/gallery/suleman-zaheer-1792743015157.jpg" alt="Suleman Zaheer — Studio Frame">
+                <button type="button" class="pj-open-btn" aria-label="Open photo">Open</button>
+              </div>
+              <div class="pj-polaroid-caption">Studio, 2026</div>
+            </div>
+
+            <div class="pj-polaroid" data-pos="2">
+              <div class="pj-polaroid-img-wrap">
+                <img src="/gallery/suleman-zaheer-1793629213878.png" alt="Suleman Zaheer — Press Portrait">
+                <button type="button" class="pj-open-btn" aria-label="Open photo">Open</button>
+              </div>
+              <div class="pj-polaroid-caption">Portrait, 2026</div>
+            </div>
+
+            <div class="pj-polaroid" data-pos="3">
+              <div class="pj-polaroid-img-wrap">
+                <img src="/legacy-backup/pic.jpg" alt="Suleman Zaheer — Archive Portrait">
+                <button type="button" class="pj-open-btn" aria-label="Open photo">Open</button>
+              </div>
+              <div class="pj-polaroid-caption">Archive, 2025</div>
+            </div>
+          </div>
+
+          <div class="pj-deck-controls">
+            <button type="button" class="pj-deck-btn" id="pjShuffleBtn">Shuffle photos ↻</button>
+            <span class="pj-deck-counter" id="pjDeckCounter">1 / 4</span>
           </div>
         </div>
 
-        <div class="stack-group">
-          <div class="stack-group-label">Backend &amp; Systems</div>
-          <div class="stack-grid">
-            <div class="stack-item"><i class="devicon-nodejs-plain colored"></i><span>Node.js</span></div>
-            <div class="stack-item"><i class="devicon-python-plain colored"></i><span>Python</span></div>
-            <div class="stack-item"><i class="devicon-laravel-plain colored"></i><span>Laravel</span></div>
-            <div class="stack-item"><i class="devicon-php-plain colored"></i><span>PHP</span></div>
-            <div class="stack-item"><i class="devicon-cplusplus-plain colored"></i><span>C++</span></div>
-            <div class="stack-item"><i class="fa-solid fa-microchip" style="color:#111110;"></i><span>WebAssembly</span></div>
-          </div>
-        </div>
-
-        <div class="stack-group">
-          <div class="stack-group-label">Mobile &amp; Design</div>
-          <div class="stack-grid">
-            <div class="stack-item"><i class="devicon-flutter-plain colored"></i><span>Flutter</span></div>
-            <div class="stack-item"><i class="devicon-dart-plain colored"></i><span>Dart</span></div>
-            <div class="stack-item"><i class="devicon-figma-plain colored"></i><span>Figma</span></div>
-            <div class="stack-item"><i class="devicon-canva-original colored"></i><span>Canva</span></div>
-          </div>
-        </div>
-
-        <div class="stack-group">
-          <div class="stack-group-label">Data, Cloud &amp; DevOps</div>
-          <div class="stack-grid">
-            <div class="stack-item"><i class="devicon-postgresql-plain colored"></i><span>PostgreSQL</span></div>
-            <div class="stack-item"><i class="devicon-mongodb-plain colored"></i><span>MongoDB</span></div>
-            <div class="stack-item"><i class="devicon-mysql-plain colored"></i><span>MySQL</span></div>
-            <div class="stack-item"><i class="devicon-docker-plain colored"></i><span>Docker</span></div>
-            <div class="stack-item"><i class="devicon-git-plain colored"></i><span>Git</span></div>
-            <div class="stack-item"><i class="devicon-firebase-plain colored"></i><span>Firebase</span></div>
-          </div>
+        <div class="pj-photos-copy">
+          <div class="pj-about-label">About me.</div>
+          <p>
+            Click any card in the stack or press <strong>Shuffle photos</strong> to browse all 4 verified portraits. Press <strong>Open</strong> on the top photo to inspect it full-screen.
+          </p>
+          <p>
+            I build clean, privacy-first software at <strong>SAMStack Tech</strong> and maintain <strong>SamToolbox</strong> — a suite of 84+ in-browser WebAssembly utilities — while studying Computer Science at <strong>UET Lahore</strong>.
+          </p>
+          <a href="/photos/" class="pj-deck-btn" style="text-decoration:none;">View full gallery →</a>
         </div>
       </div>
     </section>
 
-    <!-- ══════════════════════════════════════════════════════════
-         PHOTOS — Editorial Portrait Gallery
-    ══════════════════════════════════════════════════════════ -->
-    <section class="ed-section" id="photos" aria-labelledby="photos-heading">
-      <div class="ed-section-header">
-        <div>
-          <p class="ed-eyebrow">Visual Archive</p>
-          <h2 class="ed-title" id="photos-heading">Photos</h2>
-          <p class="ed-subtitle">Official verified portraits and press photography of Suleman Zaheer in Lahore, Pakistan. Licensed under CC BY-SA 4.0.</p>
-        </div>
-        <a href="/photos/" class="ed-link-pill">
-          View Full Gallery <span aria-hidden="true">→</span>
-        </a>
+    <!-- Full-screen Lightbox Modal -->
+    <div class="pj-lightbox" id="pjLightbox" role="dialog" aria-modal="true" aria-label="Photo preview">
+      <div class="pj-lightbox-card">
+        <button type="button" class="pj-lightbox-close" id="pjLightboxClose" aria-label="Close">×</button>
+        <img id="pjLightboxImg" src="" alt="Preview">
+        <div class="pj-lightbox-caption" id="pjLightboxCaption"></div>
       </div>
-
-      <div class="photos-editorial-grid">
-        <a href="/photos/" class="photo-tile">
-          <div class="photo-tile-media">
-            <img src="/gallery/suleman-zaheer-software-engineer-writer-lahore.jpeg" alt="Suleman Zaheer — Official Executive Portrait, Lahore, Pakistan" loading="lazy">
-          </div>
-          <div class="photo-tile-caption">
-            <div>
-              <div class="photo-tile-title">Executive Portrait</div>
-              <div class="photo-tile-meta">Lahore, Pakistan</div>
-            </div>
-            <span aria-hidden="true" style="color:#767670;">↗</span>
-          </div>
-        </a>
-
-        <a href="/photos/" class="photo-tile">
-          <div class="photo-tile-media">
-            <img src="/gallery/suleman-zaheer-1792743015157.jpg" alt="Suleman Zaheer — Software Engineer Portrait" loading="lazy">
-          </div>
-          <div class="photo-tile-caption">
-            <div>
-              <div class="photo-tile-title">Studio Frame</div>
-              <div class="photo-tile-meta">SAMStack Tech</div>
-            </div>
-            <span aria-hidden="true" style="color:#767670;">↗</span>
-          </div>
-        </a>
-
-        <a href="/photos/" class="photo-tile">
-          <div class="photo-tile-media">
-            <img src="/gallery/suleman-zaheer-1793629213878.png" alt="Suleman Zaheer — Creator of SamToolbox" loading="lazy">
-          </div>
-          <div class="photo-tile-caption">
-            <div>
-              <div class="photo-tile-title">Press Photo</div>
-              <div class="photo-tile-meta">CC BY-SA 4.0</div>
-            </div>
-            <span aria-hidden="true" style="color:#767670;">↗</span>
-          </div>
-        </a>
-      </div>
-    </section>
+    </div>
   </main>
 
   <!-- FOOTER -->
@@ -749,5 +719,6 @@
     })();
   </script>
 
+  <script src="/assets/pujayana-ui.js?v=1" defer></script>
 </body>
 </html>

@@ -2229,7 +2229,8 @@
       color: #475569; letter-spacing: .04em;
     }
   </style>
-  <link rel="stylesheet" href="/assets/editorial-theme.css?v=1">
+  <link rel="stylesheet" href="/assets/editorial-theme.css?v=2">
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&display=swap" rel="stylesheet">
 </head>
 <body>
 
@@ -2252,36 +2253,31 @@
   <!-- ══════════════════════════════════════════════════════════
        HEADER
   ══════════════════════════════════════════════════════════ -->
-  <header class="header" role="banner">
-    <div class="container nav">
-      <a href="#home" class="nav-logo" aria-label="Suleman Zaheer — Home">
-        <span class="nav-logo-badge">SZ</span>
-        <span class="nav-logo-name">
-          <span class="nav-logo-first">Suleman</span>
-          <span class="nav-logo-dot">·</span>
-          <span class="nav-logo-last">Zaheer</span>
-        </span>
-      </a>
-      <nav role="navigation" aria-label="Main navigation">
-        <ul class="nav-menu" id="navMenu">
-          <li><a href="#home"         class="nav-link active">Home</a></li>
-          <li><a href="#about"        class="nav-link">About</a></li>
-          <li><a href="#skills"       class="nav-link">Skills</a></li>
-          <li><a href="#projects"     class="nav-link">Projects</a></li>
-          <li><a href="#certificates" class="nav-link">Certs</a></li>
-          <li><a href="#achievements" class="nav-link">Awards</a></li>
-          <li><a href="#faq"          class="nav-link">FAQ</a></li>
-          <li><a href="#contact"      class="nav-link">Contact</a></li>
-          <li><a href="#contact" class="btn btn-primary nav-cta">Hire Me</a></li>
-        </ul>
+  <header class="pj-header" role="banner">
+    <div class="pj-nav-inner">
+      <a href="/" class="pj-brand" aria-label="Suleman Zaheer — Home">Suleman.</a>
+
+      <nav class="pj-pill-nav" role="navigation" aria-label="Main navigation">
+        <a href="/" class="pj-pill-link active">Home</a>
+        <a href="/about/" class="pj-pill-link">About</a>
+        <a href="#contact" class="pj-pill-link">Contact</a>
+        <a href="https://suleman-zaheer.vercel.app/suleman-zaheer-cv.pdf" target="_blank" rel="noopener noreferrer" class="pj-pill-cta">Resume</a>
       </nav>
-      <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
-        <span class="bar"></span>
-        <span class="bar"></span>
-        <span class="bar"></span>
-      </button>
+
+      <div class="pj-nav-actions">
+        <button type="button" class="pj-icon-btn" id="pjThemeToggle" aria-label="Toggle theme"><svg class="pj-icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg><svg class="pj-icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg></button>
+        <button type="button" class="pj-icon-btn pj-hamburger" id="pjHamburger" aria-label="Toggle menu" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+      </div>
     </div>
   </header>
+  <nav class="pj-mobile-drawer" id="pjMobileDrawer" aria-label="Mobile navigation">
+    <a href="/" class="active">Home</a>
+    <a href="/about/" class="">About</a>
+    <a href="/wiki/" class="">Wiki</a>
+    <a href="/photos/" class="">Photos</a>
+    <a href="#contact">Contact</a>
+    <a href="https://suleman-zaheer.vercel.app/suleman-zaheer-cv.pdf" target="_blank" rel="noopener noreferrer" class="pj-mobile-cta">Resume ↗</a>
+  </nav>
 
   <main>
 
@@ -3439,5 +3435,6 @@
   })();
   </script>
 
+  <script src="/assets/pujayana-ui.js?v=1" defer></script>
 </body>
 </html>
