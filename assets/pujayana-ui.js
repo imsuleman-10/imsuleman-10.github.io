@@ -91,4 +91,15 @@
       renderDeck();
     }
   });
+
+  // Fail-safe: guarantee preloader never traps the user
+  window.setTimeout(function () {
+    var pl = document.getElementById('preloader');
+    if (pl && !pl.classList.contains('hidden')) {
+      pl.classList.add('hidden');
+      pl.style.opacity = '0';
+      pl.style.visibility = 'hidden';
+      pl.style.pointerEvents = 'none';
+    }
+  }, 2800);
 })();

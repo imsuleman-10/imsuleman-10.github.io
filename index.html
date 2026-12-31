@@ -3282,7 +3282,7 @@
     });
 
     /* ── 2. STICKY HEADER ── */
-    const header = document.querySelector('.header');
+    const header = document.querySelector('.header') || document.querySelector('.pj-header');
     const onScroll = () => header.classList.toggle('scrolled', window.scrollY > 48);
     window.addEventListener('scroll', onScroll, { passive: true });
 
