@@ -297,14 +297,28 @@ body {
   color: var(--pj-ink) !important;
   line-height: 1.08 !important;
 }
-.hero-urdu {
-  display: block;
-  text-align: inherit !important;
+.hero-name-urdu {
+  display: block !important;
+  text-align: left !important;
   margin-top: 0.35rem !important;
   color: var(--pj-ink-soft) !important;
+  font-size: clamp(1.35rem, 2.2vw, 1.7rem) !important;
+  font-weight: 600 !important;
+}
+.hero-social-strip {
+  display: flex !important;
+  flex-wrap: wrap !important;
+  gap: 0.48rem !important;
+  margin-top: 1.15rem !important;
+}
+.hero-social-btn {
+  padding: 0.42rem 0.78rem !important;
+  font-size: 0.8rem !important;
+  border-radius: 999px !important;
 }
 @media (max-width: 1024px) {
-  .hero-urdu { text-align: center !important; }
+  .hero-name-urdu { text-align: center !important; }
+  .hero-social-strip { justify-content: center !important; }
 }
 
 /* Keep sections clean & cohesive */
