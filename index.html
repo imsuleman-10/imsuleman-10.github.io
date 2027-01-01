@@ -2349,7 +2349,7 @@
       color: #475569; letter-spacing: .04em;
     }
   </style>
-  <link rel="stylesheet" href="/assets/editorial-theme.css?v=7">
+  <link rel="stylesheet" href="/assets/editorial-theme.css?v=8">
   <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&display=swap" rel="stylesheet">
 </head>
 <body>
@@ -2698,6 +2698,52 @@
             <div class="pj-stack-circle" role="listitem" data-name="Git" tabindex="0"><i class="devicon-git-plain colored"></i></div>
             <div class="pj-stack-circle" role="listitem" data-name="GitHub" tabindex="0"><i class="devicon-github-original"></i></div>
             <div class="pj-stack-circle" role="listitem" data-name="Canva" tabindex="0"><i class="devicon-canva-plain colored"></i></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════════════════════
+         GITHUB CONTRIBUTIONS CHART (Single-View Responsive)
+    ══════════════════════════════════════════════════════════ -->
+    <section class="pj-gh-section" id="github" aria-label="GitHub Contributions">
+      <div class="container">
+        <div class="pj-gh-card reveal" id="pjGhRoot">
+          <div class="pj-gh-header">
+            <div class="pj-gh-title-wrap">
+              <span class="pj-gh-eyebrow"><i class="fa-brands fa-github"></i> @imsuleman-10 &middot; Open Source Activity</span>
+              <h2 class="pj-gh-heading"><span id="pjGhTotal">636</span> contributions in <span id="pjGhYearLabel">2026</span></h2>
+            </div>
+            <div class="pj-gh-years" id="pjGhYears" role="group" aria-label="Select contribution year"></div>
+          </div>
+          <div class="pj-gh-svg-wrap" id="pjGhSvgWrap">
+            <div class="pj-gh-tooltip" id="pjGhTooltip" role="status" aria-live="polite"></div>
+          </div>
+          <div class="pj-gh-footer">
+            <div class="pj-gh-stats">
+              <div class="pj-gh-stat">
+                <span class="pj-gh-stat-label">Active Days</span>
+                <span class="pj-gh-stat-val" id="pjGhActiveDays">—</span>
+              </div>
+              <div class="pj-gh-stat">
+                <span class="pj-gh-stat-label">Longest Streak</span>
+                <span class="pj-gh-stat-val" id="pjGhLongestStreak">—</span>
+              </div>
+              <div class="pj-gh-stat">
+                <span class="pj-gh-stat-label">Peak Day</span>
+                <span class="pj-gh-stat-val" id="pjGhPeakDay">—</span>
+              </div>
+            </div>
+            <div class="pj-gh-legend-wrap">
+              <div class="pj-gh-legend" aria-label="Contribution intensity legend">
+                <span>Less</span>
+                <i class="lvl-0"></i><i class="lvl-1"></i><i class="lvl-2"></i><i class="lvl-3"></i><i class="lvl-4"></i>
+                <span>More</span>
+              </div>
+              <a href="https://github.com/imsuleman-10" target="_blank" rel="me noopener noreferrer" class="pj-gh-profile-link">
+                View GitHub <i class="fa-solid fa-arrow-up-right-from-square" style="font-size:0.7rem;"></i>
+              </a>
+            </div>
           </div>
         </div>
       </div>
@@ -3630,5 +3676,6 @@
   </script>
 
   <script src="/assets/pujayana-ui.js?v=1" defer></script>
+  <script src="/assets/github-chart.js?v=1" defer></script>
 </body>
 </html>
