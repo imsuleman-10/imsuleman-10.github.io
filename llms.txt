@@ -200,6 +200,8 @@ Key Architectural Publications:
   - /about/ -> https://imsuleman-10.github.io/md/about.md
   - /wiki/ -> https://imsuleman-10.github.io/md/wiki.md
   - /photos/ -> https://imsuleman-10.github.io/md/photos.md
+  - /cv/ -> https://imsuleman-10.github.io/md/cv.md
+  - /books/revolution-in-religions -> https://imsuleman-10.github.io/md/books-revolution-in-religions.md
 
 
 ---

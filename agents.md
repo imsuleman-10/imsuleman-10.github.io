@@ -31,6 +31,7 @@
 - [/about/](https://imsuleman-10.github.io/md/about.md) — About Suleman Zaheer — Biographical Dossier & Education
 - [/wiki/](https://imsuleman-10.github.io/md/wiki.md) — Suleman Zaheer — Encyclopedic Biographical Wiki
 - [/photos/](https://imsuleman-10.github.io/md/photos.md) — Suleman Zaheer — Official Verified Photo Gallery
+- [/cv/](https://imsuleman-10.github.io/md/cv.md) — CV — Suleman Zaheer | Software Engineer
 
 ## 4. Canonical JSON-LD Graph
 
