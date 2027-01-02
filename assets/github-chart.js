@@ -115,6 +115,71 @@
 
     var state = normalizeData(FALLBACK);
     var selectedYear = pickBestYear(state.totals);
+    var activeCells = [];
+    var currentMeta = { total: 0, activeDays: 0, longest: 0, maxCount: 0, weeks: 53 };
+    var prefersReduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var rafPending = false;
+    var lastProgress = -1;
+
+    function clamp01(v) {
+      return v < 0 ? 0 : (v > 1 ? 1 : v);
+    }
+
+    function applyScrollProgress(p) {
+      p = clamp01(p);
+      if (Math.abs(p - lastProgress) < 0.002) return;
+      lastProgress = p;
+
+      var total = activeCells.length;
+      if (total > 0) {
+        // Left-to-right sweep based on week column so Jan fills first and Dec fills last
+        var cutoff = p * (currentMeta.weeks + 2);
+        for (var i = 0; i < total; i++) {
+          var item = activeCells[i];
+          var show = item.col <= cutoff && p > 0.01;
+          var targetClass = 'pj-gh-cell ' + (show ? ('pj-gh-lvl-' + item.lvl + ' is-revealed') : 'pj-gh-lvl-0 is-unrevealed');
+          if (item.rect.getAttribute('class') !== targetClass) {
+            item.rect.setAttribute('class', targetClass);
+          }
+        }
+      }
+
+      if (totalEl) {
+        totalEl.textContent = Math.round(currentMeta.total * p).toLocaleString();
+      }
+      if (statActiveEl) {
+        statActiveEl.textContent = Math.round(currentMeta.activeDays * p).toLocaleString();
+      }
+      if (statStreakEl) {
+        var ls = Math.round(currentMeta.longest * p);
+        statStreakEl.textContent = ls + (ls === 1 ? ' day' : ' days');
+      }
+      if (statPeakEl) {
+        var pk = Math.round(currentMeta.maxCount * p);
+        statPeakEl.textContent = pk + (pk === 1 ? ' commit' : ' commits');
+      }
+    }
+
+    function updateScroll() {
+      rafPending = false;
+      if (prefersReduced) {
+        applyScrollProgress(1);
+        return;
+      }
+      var rect = root.getBoundingClientRect();
+      var vh = window.innerHeight || document.documentElement.clientHeight || 800;
+      // Start filling as chart enters bottom of screen, reach 100% by upper-middle viewport
+      var start = vh * 0.92;
+      var end = vh * 0.34;
+      var progress = (start - rect.top) / Math.max(1, (start - end));
+      applyScrollProgress(progress);
+    }
+
+    function scheduleScrollUpdate() {
+      if (rafPending) return;
+      rafPending = true;
+      window.requestAnimationFrame(updateScroll);
+    }
 
     function showTip(text, evt) {
       if (!tooltip || !svgWrap) return;
@@ -161,11 +226,17 @@
         ? state.totals[selectedYear]
         : info.sum;
 
-      if (totalEl) totalEl.textContent = displayTotal.toLocaleString();
+      currentMeta = {
+        total: displayTotal,
+        activeDays: info.activeDays,
+        longest: info.longest,
+        maxCount: info.maxCount,
+        weeks: info.weeks
+      };
+      activeCells = [];
+      lastProgress = -1;
+
       if (yearLabelEl) yearLabelEl.textContent = selectedYear;
-      if (statActiveEl) statActiveEl.textContent = info.activeDays.toLocaleString();
-      if (statStreakEl) statStreakEl.textContent = info.longest + (info.longest === 1 ? ' day' : ' days');
-      if (statPeakEl) statPeakEl.textContent = info.maxCount + (info.maxCount === 1 ? ' commit' : ' commits');
 
       // Remove previous SVG only, preserve tooltip
       var oldSvg = svgWrap.querySelector('svg');
@@ -241,10 +312,14 @@
           height: cell,
           rx: 2.4,
           ry: 2.4,
-          class: 'pj-gh-cell pj-gh-lvl-' + lvl,
+          class: 'pj-gh-cell pj-gh-lvl-0 is-unrevealed',
           'data-date': c.date,
-          'data-count': c.count
+          'data-count': c.count,
+          'data-level': lvl
         }, svg);
+        if (c.count > 0) {
+          activeCells.push({ rect: rect, col: col, lvl: lvl, count: c.count });
+        }
         var label = c.count === 0
           ? 'No contributions on ' + formatDate(c.date)
           : c.count + (c.count === 1 ? ' contribution' : ' contributions') + ' on ' + formatDate(c.date);
@@ -258,6 +333,7 @@
       });
 
       svgWrap.insertBefore(svg, svgWrap.firstChild);
+      updateScroll();
     }
 
     function render() {
@@ -265,6 +341,8 @@
       renderChart();
     }
 
+    window.addEventListener('scroll', scheduleScrollUpdate, { passive: true });
+    window.addEventListener('resize', scheduleScrollUpdate, { passive: true });
     document.addEventListener('click', hideTip);
     render();
 

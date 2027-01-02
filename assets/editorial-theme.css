@@ -1229,9 +1229,17 @@ html[data-theme="dark"] .pj-proj-card:hover {
 }
 .pj-gh-cell {
   cursor: pointer;
-  transition: opacity 0.14s ease, stroke 0.14s ease;
+  transform-box: fill-box;
+  transform-origin: center;
+  transition: fill 0.28s ease, transform 0.24s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.14s ease, stroke 0.14s ease;
   stroke: rgba(27, 31, 35, 0.06);
   stroke-width: 0.6;
+}
+.pj-gh-cell.is-revealed {
+  transform: scale(1);
+}
+.pj-gh-cell.is-unrevealed {
+  transform: scale(0.92);
 }
 .pj-gh-cell:hover {
   stroke: var(--pj-ink);
