@@ -1,0 +1,34 @@
+name: SEO, Identity & Schema Validation
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+    branches:
+      - main
+
+permissions:
+  contents: read
+
+jobs:
+  validate-seo:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Validate sitemap generation (dry check)
+        run: node scripts/generate-sitemap.js
+
+      - name: Verify sitemap.xml has valid XML syntax
+        run: |
+          python3 -c "import xml.etree.ElementTree as ET; ET.parse('sitemap.xml'); ET.parse('sitemap-images.xml'); print('XML OK')"
+
+      - name: Run SEO, Identity, JSON-LD & Robots validation
+        run: node scripts/validate-seo.js
